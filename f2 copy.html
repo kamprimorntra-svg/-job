@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>word3</title>
+    <style>
+            body {
+            background-color: #f8f9fa; /* สีพื้นหลังอ่อน */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .form-container {
+            background: white;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            width: 100%; /* เต็มจอ */
+            max-width: 500px; /* จำกัดความกว้าง */
+        }
+        .form-header {
+            background-color: #B0C5A4;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            color: white;
+            margin-bottom: 20px;
+        }
+        .form-header h2 {
+            margin: 0;
+        }
+        .form-control, .form-select {
+            height: 30px; /* กำหนดความสูงเท่ากันทุกช่อง */
+            flex: 1;  /* ให้ยึดตามพื้นที่ ที่เหลือ */
+        }
+        .text-danger{
+            color: #FF2929;
+        }
+        .mb-3{
+            display: flex;
+            align-items: center; /* จัดให้อยู่กลางในแนวตั้ง */
+            margin-bottom: 20px;
+        }
+        .form-label{
+            width: 150px;
+            text-align: left;
+            margin-right: 10px;
+        }
+        .mb-4{
+            width: 100%;
+            padding:12px;
+            background: #FF4545b9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor:pointer;
+            font-size: 16px; 
+            transition: 0.3s;
+            /* เมื่อชี้ที่ปุ่ม */
+        }
+    </style>
+</head>
+<body>
+<div class="form-container">
+<div class="form-header">
+            <h2>สมัครสมาชิก</h2> 
+        </div>
+    <form>
+    <div class="mb-3">
+    <label for="email" class="form-label">Email / Username : </label>
+    <input type="email" class="form-control" id="email" required> <span class="text-danger">*</span>
+      </div>
+      <div class="mb-3">
+                <label for="displayName" class="form-label"> ชื่อแสดงในเว็บไซต์ : </label>
+                <input type="text" class="form-control" id="displayName" required>  <span class="text-danger">*</span>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">รหัสผ่าน : </label>
+                <input type="password" class="form-control" id="password" required> <span class="text-danger">*</span>
+            </div>
+            <div class="mb-3">
+                <label for="confirmPassword" class="form-label">ยืนยันรหัสผ่าน : </label>
+                <input type="password" class="form-control" id="confirmPassword" required> <span class="text-danger">*</span>
+            </div>
+            <div class="mb-3">
+                <label for="firstName" class="form-label">ชื่อ : </label>
+                <input type="text" class="form-control" id="firstName" required> <span class="text-danger">*</span>
+            </div>
+            <div class="mb-3">
+                <label for="lastName" class="form-label">นามสกุล : </label>
+                <input type="text" class="form-control" id="lastName" required> <span class="text-danger">*</span>
+            </div>
+            <div class="mb-3">
+                <label for="address" class="form-label">ที่อยู่ : </span></label>
+                <textarea class="form-control" id="address" rows="3" required></textarea> <span class="text-danger">*</span>
+            </div>
+            <div class="mb-3">
+                <label for="province" class="form-label">จังหวัด : </label>
+                <input type="text" class="form-control" id="province" required> <span class="text-danger">*</span>
+            </div>
+            <div class="mb-3">
+                <label for="country" class="form-label">ประเทศ : </label> 
+                <select class="form-select" id="country" required> 
+                    <option value="Thailand" selected>Thailand</option>
+                    <option value="cambodia">cambodia</option>
+                    <option value="South Korea">South Korea</option>
+                    <option value="North Korea">North Korea</option>
+                    <option value="Qatar">North Korea</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="zipcode"  class="form-label">รหัสไปรษณีย์ : </label>
+                <input type="text" class="form-control" id="zipcode" required> <span class="text-danger">*</span>
+            </div>
+            <div class="mb-3">
+                <label for="phone" class="form-label">โทรศัพท์ <span class="text-danger">*</span></label>
+                <input type="tel" class="form-control" id="phone" required>
+            </div>
+            <div class="mb-3">
+                <label for="mobile" class="form-label">โทรศัพท์เคลื่อนที่ :</label>
+                <input type="tel" class="form-control" id="mobile" required>  <span class="text-danger">*</span>
+            </div>
+            <button type="submit" class="mb-4">สมัครสมาชิก</button>
+    </form> 
+</div>
+</body>
+</html>
